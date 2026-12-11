@@ -1,0 +1,35 @@
+# Workspace & migration outputs (never commit personal media!)
+migration_workspace/
+staging/
+output/
+ready_for_iphone/
+review_quarantine/
+skipped_already_on_iphone/
+corrupt_quarantine/
+smoke_test_sample/
+
+# Media extensions safety net
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.webp
+*.gif
+*.mp4
+*.mov
+*.m4v
+*.3gp
+*.dng
+*.csv
+
+# Python / OS
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

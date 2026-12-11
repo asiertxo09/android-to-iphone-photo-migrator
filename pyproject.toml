@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "android-to-iphone-photo-migrator"
+version = "1.0.0"
+description = "Fix missing EXIF/QuickTime timestamps (WhatsApp, Screenshots, Smart Switch shifts) and auto-quarantine junk/duplicates when migrating from Android to iPhone."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "opencv-python-headless>=4.8.0,<5.0.0",
+]
+
+[project.scripts]
+android2iphone = "migrate:main"
